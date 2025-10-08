@@ -1,0 +1,22 @@
+body{
+    font-family:'Times New Roman', Times, serif;
+    text-align: center;
+    padding: 20px;
+}
+
+#taskInput {
+  padding: 5px;
+  width: 200px;
+}
+
+#addBtn {
+  padding: 5px 10px;
+  margin-left: 5px;
+  cursor: pointer;
+}
+
+ul {
+  list-style-type:none;
+  padding: 0;
+  margin-top: 20px;
+}
