@@ -9,4 +9,7 @@ addBtn.addEventListener('click', function(){
         alert('Enter Value!');
         return;
     }
+
+    const li = document.createElement('li');
+    li.textContent = taskText
 });
