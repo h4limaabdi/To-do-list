@@ -19,5 +19,5 @@ addBtn.addEventListener('click', function(){
         li.remove();
     });
 
-    
+    taskInput.value = '';
 });
