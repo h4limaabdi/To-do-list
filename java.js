@@ -11,5 +11,13 @@ addBtn.addEventListener('click', function(){
     }
 
     const li = document.createElement('li');
-    li.textContent = taskText
+    li.textContent = taskText;
+
+    taskList.appendChild(li);
+
+    li this.addEventListener('click', function() {
+        li.remove();
+    });
+
+    
 });
